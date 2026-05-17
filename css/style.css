@@ -130,7 +130,6 @@ header .container img {
   cursor: pointer;
 }
 
-/* التنسيق الجديد لغلاف عناصر التحكم وزرار المنيو */
 .header-controls {
   display: flex;
   align-items: center;
@@ -138,7 +137,7 @@ header .container img {
 }
 
 .menu-btn {
-  display: none; /* مخفي في الشاشات الكبيرة */
+  display: none; 
   background: none;
   border: none;
   color: var(--Title-color);
@@ -570,7 +569,7 @@ footer {
 }
 /* End Footer */
 
-/* التنسيق الجديد لزرار الـ Button Up */
+
 .scroll-up-btn {
   position: fixed;
   bottom: 30px;
@@ -584,7 +583,7 @@ footer {
   font-size: 20px;
   font-weight: bold;
   cursor: pointer;
-  display: none; /* بيظهر بالجافا سكريبت عند السكرول */
+  display: none; 
   align-items: center;
   justify-content: center;
   z-index: 2000;
